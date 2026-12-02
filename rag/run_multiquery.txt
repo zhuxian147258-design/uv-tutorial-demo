@@ -1,0 +1,77 @@
+﻿python.exe : C:\deep seek\uv-demo\rag\rag_multiquery.py:26: DeprecationWarning: `langchain-community` is being sunset a
+nd is no longer actively maintained. See https://github.com/langchain-ai/langchain-community/issues/674 for details and
+ migration guidance toward standalone integration packages.
+所在位置 行:4 字符: 1
++ & '.venv\Scripts\python.exe' rag\rag_multiquery.py 2>&1 | Out-File -F ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\deep seek\uv...ation packages.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  from langchain_community.vectorstores import FAISS
+Generated queries: ['合肥新能源产业有哪些重点布局和项目？', '合肥芯片半导体产业有哪些规划、企业和产业链布局？', '合肥在新能源与集成电路领域出台了哪些政策并引进了哪些重点企业？']
+Building prefix dict from the default dictionary ...
+Building prefix dict from the default dictionary ...
+Loading model from cache C:\deep seek\uv-demo\jieba.cache
+Loading model from cache C:\deep seek\uv-demo\jieba.cache
+Loading model cost 0.641 seconds.
+Loading model cost 0.641 seconds.
+Prefix dict has been built successfully.
+Prefix dict has been built successfully.
+加载 bge-small-zh-v1.5 …
+就绪
+
+==========================================================================
+A. 教程复刻：MultiQueryRetriever + 中文改写提示词
+==========================================================================
+
+== 基础检索（单问法）==
+  - 阳光电源：位于合肥，属新能源行业，主营光伏逆变器与储能系统。
+  - 长鑫存储：位于合肥，属半导体行业，从事 DRAM 存储芯片设计与制造。
+
+== Multi-Query 检索（多问法合并）==
+  - 阳光电源：位于合肥，属新能源行业，主营光伏逆变器与储能系统。
+  - 蔚来汽车：位于合肥，属新能源汽车行业，以换电网络著称。
+  - 长鑫存储：位于合肥，属半导体行业，从事 DRAM 存储芯片设计与制造。
+  - 京东方：位于合肥，属新型显示行业，生产微晶面板与 OLED 器件。
+
+  耗时 1.37s
+
+== 改写出的问法 ==
+  · 合肥新能源产业有哪些重点领域、龙头企业和项目布局？
+  · 合肥芯片与集成电路产业链在政策、园区和企业方面如何布局？
+  · 合肥推动新能源与芯片产业协同发展有哪些规划和投资举措？
+
+==========================================================================
+B. 赛事 RAG：base hybrid vs Multi-Query hybrid（15 条评估问题）
+==========================================================================
+父块 14 / 子块 114
+
+方式              Recall@1  Recall@3  Recall@5    MRR@10
+--------------------------------------------------------------------------
+base                93.3%    100.0%    100.0%     0.956
+mq_equal            93.3%    100.0%    100.0%     0.967
+mq_orig2            93.3%    100.0%    100.0%     0.956
+
+有 9/15 条问题的 top3 因改写发生了变化
+
+改写示例（前 3 条）：
+
+  问：第 4 届（2022 年）比赛是哪一天？
+    · 第4届2022年比赛具体的举办日期是哪天？
+    · 2022年第4届赛事是在几月几日举行的？
+    · 请问第4届（2022年）比赛安排在哪一天？
+    base=['p005', 'p006', 'p004']  mq=['p005', 'p007', 'p011']  gold=['p005']
+
+  问：2024 年有多少人参赛？
+    · 2024年参赛人数是多少？
+    · 2024年这项比赛有多少参赛者？
+    · 2024年赛事参与人数统计是多少？
+    base=['p007', 'p001', 'p006']  mq=['p007', 'p006', 'p001']  gold=['p006']
+
+  问：一等奖的奖金是多少？
+    · 一等奖奖金金额是多少？
+    · 一等奖的奖励标准是什么？
+    · 获得一等奖可以得到多少奖金？
+    base=['p011', 'p010', 'p008']  mq=['p011', 'p008', 'p010']  gold=['p011']
+
+结果已保存：C:\deep seek\uv-demo\rag\eval_multiquery.json

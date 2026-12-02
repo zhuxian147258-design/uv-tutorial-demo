@@ -1,0 +1,22 @@
+[project]
+name = "lc"
+version = "0.2.0"
+description = ""
+requires-python = ">=3.12"
+dependencies = [
+    "langchain>=1.1",
+    "langchain-openai",
+    "python-dotenv",
+    "langchain-community",
+    "langchain-text-splitters",
+    "faiss-cpu",
+    "deepagents>=0.7.32",
+    "ipykernel>=7.4.0",
+    "rank-bm25>=0.2.2",
+    "fastembed>=0.9.1",
+    "jieba>=0.42.1",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true

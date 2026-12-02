@@ -1,0 +1,210 @@
+﻿lc v0.2.0
+├── deepagents v0.7.37
+│   ├── langchain v1.5.0
+│   │   ├── langchain-core v1.8.0
+│   │   │   ├── certifi v2026.10.23
+│   │   │   ├── httpx v0.28.1
+│   │   │   │   ├── anyio v4.16.0
+│   │   │   │   │   ├── idna v3.20
+│   │   │   │   │   └── typing-extensions v4.16.0
+│   │   │   │   ├── certifi v2026.10.23
+│   │   │   │   ├── httpcore v1.0.9
+│   │   │   │   │   ├── certifi v2026.10.23
+│   │   │   │   │   └── h11 v0.16.0
+│   │   │   │   └── idna v3.20
+│   │   │   ├── jsonpatch v1.47
+│   │   │   │   └── jsonpointer v3.12
+│   │   │   ├── langchain-protocol v0.0.21
+│   │   │   │   └── typing-extensions v4.16.0
+│   │   │   ├── langsmith v0.14.17
+│   │   │   │   ├── anyio v4.16.0 (*)
+│   │   │   │   ├── distro v1.9.0
+│   │   │   │   ├── httpx2 v2.16.0
+│   │   │   │   │   ├── anyio v4.16.0 (*)
+│   │   │   │   │   ├── httpcore2 v2.16.0
+│   │   │   │   │   │   ├── h11 v0.16.0
+│   │   │   │   │   │   └── truststore v0.10.5
+│   │   │   │   │   ├── idna v3.20
+│   │   │   │   │   ├── truststore v0.10.5
+│   │   │   │   │   └── typing-extensions v4.16.0
+│   │   │   │   ├── orjson v3.13.0
+│   │   │   │   ├── packaging v26.3
+│   │   │   │   ├── pydantic v2.14.3
+│   │   │   │   │   ├── annotated-types v0.8.0
+│   │   │   │   │   ├── pydantic-core v2.50.4
+│   │   │   │   │   │   └── typing-extensions v4.16.0
+│   │   │   │   │   ├── typing-extensions v4.16.0
+│   │   │   │   │   └── typing-inspection v0.4.5
+│   │   │   │   │       └── typing-extensions v4.16.0
+│   │   │   │   ├── requests v2.34.2
+│   │   │   │   │   ├── certifi v2026.10.23
+│   │   │   │   │   ├── charset-normalizer v3.5.2
+│   │   │   │   │   ├── idna v3.20
+│   │   │   │   │   └── urllib3 v2.8.0
+│   │   │   │   ├── requests-toolbelt v1.0.0
+│   │   │   │   │   └── requests v2.34.2 (*)
+│   │   │   │   ├── sniffio v1.3.1
+│   │   │   │   ├── typing-extensions v4.16.0
+│   │   │   │   ├── uuid-utils v0.19.0
+│   │   │   │   ├── websockets v17.4
+│   │   │   │   ├── xxhash v4.1.0
+│   │   │   │   └── zstandard v0.25.0
+│   │   │   ├── packaging v26.3
+│   │   │   ├── pydantic v2.14.3 (*)
+│   │   │   ├── pyyaml v6.0.3
+│   │   │   ├── tenacity v9.1.4
+│   │   │   ├── typing-extensions v4.16.0
+│   │   │   └── uuid-utils v0.19.0
+│   │   ├── langgraph v1.2.21
+│   │   │   ├── langchain-core v1.8.0 (*)
+│   │   │   ├── langgraph-checkpoint v4.3.1
+│   │   │   │   ├── langchain-core v1.8.0 (*)
+│   │   │   │   └── ormsgpack v1.13.1
+│   │   │   ├── langgraph-prebuilt v1.1.1
+│   │   │   │   ├── langchain-core v1.8.0 (*)
+│   │   │   │   └── langgraph-checkpoint v4.3.1 (*)
+│   │   │   ├── langgraph-sdk v0.4.14
+│   │   │   │   ├── httpx v0.28.1 (*)
+│   │   │   │   ├── langchain-core v1.8.0 (*)
+│   │   │   │   ├── langchain-protocol v0.0.21 (*)
+│   │   │   │   ├── orjson v3.13.0
+│   │   │   │   └── websockets v17.4
+│   │   │   ├── pydantic v2.14.3 (*)
+│   │   │   └── xxhash v4.1.0
+│   │   └── pydantic v2.14.3 (*)
+│   ├── langchain-anthropic v1.7.10
+│   │   ├── anthropic v2.8.0
+│   │   │   ├── anyio v4.16.0 (*)
+│   │   │   ├── docstring-parser v0.18.0
+│   │   │   ├── httpx2 v2.16.0 (*)
+│   │   │   ├── jiter v0.19.0
+│   │   │   ├── opentelemetry-api v1.45.2
+│   │   │   │   └── typing-extensions v4.16.0
+│   │   │   ├── pydantic v2.14.3 (*)
+│   │   │   ├── sniffio v1.3.1
+│   │   │   └── typing-extensions v4.16.0
+│   │   ├── langchain-core v1.8.0 (*)
+│   │   └── pydantic v2.14.3 (*)
+│   ├── langchain-core v1.8.0 (*)
+│   ├── langchain-google-genai v4.5.0
+│   │   ├── filetype v1.2.0
+│   │   ├── google-genai v3.3.0
+│   │   │   ├── anyio v4.16.0 (*)
+│   │   │   ├── distro v1.9.0
+│   │   │   ├── google-auth[requests] v2.62.2
+│   │   │   │   ├── cryptography v50.0.2
+│   │   │   │   │   └── cffi v2.1.1
+│   │   │   │   │       └── pycparser v3.12
+│   │   │   │   ├── pyasn1-modules v0.4.2
+│   │   │   │   │   └── pyasn1 v0.6.5
+│   │   │   │   └── requests v2.34.2 (extra: requests) (*)
+│   │   │   ├── httpx2 v2.16.0 (*)
+│   │   │   ├── pydantic v2.14.3 (*)
+│   │   │   ├── requests v2.34.2 (*)
+│   │   │   ├── sniffio v1.3.1
+│   │   │   ├── tenacity v9.1.4
+│   │   │   ├── typing-extensions v4.16.0
+│   │   │   └── websockets v17.4
+│   │   ├── langchain-core v1.8.0 (*)
+│   │   └── pydantic v2.14.3 (*)
+│   ├── langsmith v0.14.17 (*)
+│   ├── packaging v26.3
+│   └── wcmatch v12.0.1
+│       └── bracex v3.2.2
+├── faiss-cpu v1.16.0
+│   ├── numpy v2.5.4
+│   └── packaging v26.3
+├── ipykernel v7.4.0
+│   ├── comm v0.2.3
+│   ├── debugpy v1.8.22
+│   ├── ipython v9.18.1
+│   │   ├── colorama v0.4.6
+│   │   ├── ipython-pygments-lexers v1.1.1
+│   │   │   └── pygments v2.21.0
+│   │   ├── jedi v0.20.1
+│   │   │   └── parso v0.8.7
+│   │   ├── matplotlib-inline v0.2.2
+│   │   │   └── traitlets v5.16.1
+│   │   ├── prompt-toolkit v3.0.53
+│   │   │   └── wcwidth v0.9.4
+│   │   ├── psutil v7.2.2
+│   │   ├── pygments v2.21.0
+│   │   ├── stack-data v0.6.3
+│   │   │   ├── asttokens v3.0.2
+│   │   │   ├── executing v2.3.0
+│   │   │   └── pure-eval v0.2.4
+│   │   └── traitlets v5.16.1
+│   ├── jupyter-client v8.10.0
+│   │   ├── jupyter-core v5.9.1
+│   │   │   ├── platformdirs v4.14.5
+│   │   │   └── traitlets v5.16.1
+│   │   ├── python-dateutil v4.0.0
+│   │   │   └── tzdata v2026.6
+│   │   ├── pyzmq v27.3.0
+│   │   ├── tornado v6.6.1
+│   │   ├── traitlets v5.16.1
+│   │   └── typing-extensions v4.16.0
+│   ├── jupyter-core v5.9.1 (*)
+│   ├── matplotlib-inline v0.2.2 (*)
+│   ├── nest-asyncio2 v1.7.4
+│   ├── packaging v26.3
+│   ├── pyzmq v27.3.0
+│   ├── tornado v6.6.1
+│   └── traitlets v5.16.1
+├── langchain v1.5.0 (*)
+├── langchain-community v0.4.2
+│   ├── aiohttp v3.14.5
+│   │   ├── aiohappyeyeballs v2.7.1
+│   │   ├── aiosignal v1.4.0
+│   │   │   ├── frozenlist v1.8.0
+│   │   │   └── typing-extensions v4.16.0
+│   │   ├── attrs v26.1.0
+│   │   ├── frozenlist v1.8.0
+│   │   ├── multidict v7.2.1
+│   │   ├── propcache v0.5.4
+│   │   ├── typing-extensions v4.16.0
+│   │   └── yarl v1.25.1
+│   │       ├── idna v3.20
+│   │       ├── multidict v7.2.1
+│   │       └── propcache v0.5.4
+│   ├── httpx-sse v0.4.3
+│   ├── langchain-classic v1.0.8
+│   │   ├── langchain-core v1.8.0 (*)
+│   │   ├── langchain-text-splitters v1.1.3
+│   │   │   └── langchain-core v1.8.0 (*)
+│   │   ├── langsmith v0.14.17 (*)
+│   │   ├── pydantic v2.14.3 (*)
+│   │   ├── pyyaml v6.0.3
+│   │   ├── requests v2.34.2 (*)
+│   │   └── sqlalchemy v2.1.8
+│   │       └── typing-extensions v4.16.0
+│   ├── langchain-core v1.8.0 (*)
+│   ├── langsmith v0.14.17 (*)
+│   ├── numpy v2.5.4
+│   ├── pydantic-settings v2.16.2
+│   │   ├── pydantic v2.14.3 (*)
+│   │   ├── python-dotenv v1.2.4
+│   │   ├── typing-extensions v4.16.0
+│   │   └── typing-inspection v0.4.5 (*)
+│   ├── pyyaml v6.0.3
+│   ├── requests v2.34.2 (*)
+│   ├── sqlalchemy v2.1.8 (*)
+│   └── tenacity v9.1.4
+├── langchain-openai v1.7.4
+│   ├── certifi v2026.10.23
+│   ├── langchain-core v1.8.0 (*)
+│   ├── openai v3.50.0
+│   │   ├── anyio v4.16.0 (*)
+│   │   ├── httpx2 v2.16.0 (*)
+│   │   ├── jiter v0.19.0
+│   │   ├── pydantic v2.14.3 (*)
+│   │   ├── sniffio v1.3.1
+│   │   └── typing-extensions v4.16.0
+│   └── tiktoken v0.14.0
+│       ├── regex v2026.11.9
+│       └── requests v2.34.2 (*)
+├── langchain-text-splitters v1.1.3 (*)
+├── python-dotenv v1.2.4
+└── rank-bm25 v0.2.2
+    └── numpy v2.5.4
+(*) Package tree already displayed
